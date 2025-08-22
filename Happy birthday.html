@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday My Love Yana ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ff99cc, #ff66b2, #ff3385);
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      text-align: center;
+      overflow: hidden;
+    }
+    h1 {
+      font-size: 3em;
+      margin-top: 30px;
+      animation: glow 2s infinite alternate;
+    }
+    h2 {
+      margin: 15px 0;
+      font-size: 1.5em;
+    }
+    .photo img {
+      width: 280px;
+      border-radius: 25px;
+      margin-top: 20px;
+      border: 5px solid white;
+      box-shadow: 0 0 25px rgba(255,255,255,0.9);
+    }
+    p {
+      font-size: 1.2em;
+      margin: 20px auto;
+      width: 80%;
+      line-height: 1.6;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 15px #fff, 0 0 30px #ff66b2, 0 0 45px #ff1493; }
+      to { text-shadow: 0 0 25px #fff, 0 0 50px #ff66b2, 0 0 70px #ff1493; }
+    }
+    /* animasi hati jatuh */
+    .heart {
+      position: fixed;
+      top: -10px;
+      color: red;
+      font-size: 20px;
+      animation: fall linear infinite;
+    }
+    @keyframes fall {
+      to {
+        transform: translateY(100vh) rotate(360deg);
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>🎂 Happy Birthday Yana 🎂</h1>
+  <h2>My One and Only ❤️</h2>
+  
+  <div class="photo">
+    <img src="https://files.catbox.moe/pkmy1a.jpg" alt="Yana">
+  </div>
+  
+  <p>
+    Dear Yana,<br>
+    On this special day, I just want you to know...  
+    You are the most precious gift in my life.  
+    May your days be filled with joy, love, and endless happiness.  
+    I’m so grateful to have you by my side. 💕  
+  </p>
+
+  <p>✨ I Love You Forever ✨</p>
+
+  <!-- Background Music -->
+  <audio autoplay loop>
+    <source src="romantic.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Script untuk love hearts -->
+  <script>
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerHTML = "❤️";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = Math.random() * 20 + 15 + "px";
+      heart.style.animationDuration = (Math.random() * 3 + 2) + "s";
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 5000);
+    }
+    setInterval(createHeart, 300);
+  </script>
+</body>
+</html>
